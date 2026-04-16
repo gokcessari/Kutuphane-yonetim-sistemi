@@ -87,4 +87,5 @@ def ana_menu():
         elif secim == "7":
             break
 
-ana_menu()
+if __name__ == "__main__":
+    ana_menu()
